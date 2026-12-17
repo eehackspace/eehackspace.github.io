@@ -28,7 +28,7 @@ Membership is 18+ only and unaccompanied children are not allowed on site. But a
 
 ## What are the rules?
 
-We keep them short: a small set of [rules](https://wiki.eehack.space/index.php/Rules) and a [health and safety policy](https://wiki.eehack.space/index.php/Health_and_Safety_Policy) for using the facilities, and a [code of conduct](https://wiki.eehack.space/index.php/Code_of_Conduct) that applies on site and in our online spaces such as Discord. Problems are handled through our [grievance procedure](https://wiki.eehack.space/index.php/Grievance_Procedure). We collect some personal data as required by law and to provide access - see the [privacy policy](https://wiki.eehack.space/index.php/East_Essex_Hackspace:Privacy_policy).
+We keep them short: a small set of [rules](https://wiki.eehack.space/index.php/Rules) and a [health and safety policy](https://wiki.eehack.space/index.php/Health_and_Safety_Policy) for using the facilities, and a [code of conduct](https://wiki.eehack.space/index.php/Code_of_Conduct) that applies on site and in our online spaces such as Discord. Problems are handled through our [grievance procedure](https://wiki.eehack.space/index.php/Grievance_Procedure). We collect some personal data as required by law and to provide access - see the [Privacy Policy](/privacy-policy/).
 
 ## When can I visit?
 

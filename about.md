@@ -30,7 +30,7 @@ Membership of the Hackspace is 18+ only. Unaccompanied children are not allowed 
 
 We have a small number of rules and a Health & Safety policy relating to the use of our facilities, and while on-site (or using our virtual spaces such as Discord) we expect everyone to adhere to our [Code of Conduct](https://wiki.eehack.space/index.php/Code_of_Conduct). Failure to follow these will be handled by our [Grievance Procedure](https://wiki.eehack.space/index.php/Grievance_Procedure).
 
-We collect some personal data as required by law and to provide access to users - see our [Privacy Policy](https://wiki.eehack.space/index.php/East_Essex_Hackspace:Privacy_policy) for details.
+We collect some personal data as required by law and to provide access to users - see our [Privacy Policy](/privacy-policy/) for details.
 {% endcapture %}
 {% include section.html content=rules_content %}
 
